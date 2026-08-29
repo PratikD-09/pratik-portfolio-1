@@ -17,6 +17,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
+    icons: {
+    icon: "/icon.png",
+  },
   openGraph: {
     type: "website",
     url: SITE.url,
